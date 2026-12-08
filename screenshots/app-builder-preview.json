@@ -1,0 +1,41 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Oberg & Co. | Certified Public Accountants in Willow Grove",
+      "hasCanvas": false,
+      "bodyTextLen": 5696,
+      "bodyTextHash": "f8fab5e1dee5c3c2a540d652f70c8377f35e237c55007820328ece411421d4ff",
+      "bodyTextPrefix": "Skip to content Oberg & Co. CERTIFIED PUBLIC ACCOUNTANTS About U",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Oberg & Co. | Certified Public Accountants in Willow Grove",
+      "hasCanvas": false,
+      "bodyTextLen": 5709,
+      "bodyTextHash": "9be180f6308d3d074a6c586ac275184c06f98e70d27cfaa189932a010828cc72",
+      "bodyTextPrefix": "Skip to content Oberg & Co.Certified Public Accountants About Us",
+      "horizontalOverflow": false,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep)",
+        "Failed to load resource: the server responded with a status of 504 (Outdated Optimize Dep)"
+      ],
+      "pageErrors": [
+        "Failed to fetch dynamically imported module: http://127.0.0.1:8080/node_modules/@tanstack/react-start/dist/plugin/default-entry/client.tsx"
+      ],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

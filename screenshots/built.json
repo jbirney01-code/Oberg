@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Oberg & Co. | Certified Public Accountants in Willow Grove",
+      "hasCanvas": false,
+      "bodyTextLen": 5696,
+      "bodyTextHash": "f8fab5e1dee5c3c2a540d652f70c8377f35e237c55007820328ece411421d4ff",
+      "bodyTextPrefix": "Skip to content Oberg & Co. CERTIFIED PUBLIC ACCOUNTANTS About U",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Oberg & Co. | Certified Public Accountants in Willow Grove",
+      "hasCanvas": false,
+      "bodyTextLen": 5599,
+      "bodyTextHash": "f0b58526b18521cad5c400c560cd7523c3feb0c9e825b44cefc9c375f2cae373",
+      "bodyTextPrefix": "Skip to content Oberg & Co. CERTIFIED PUBLIC ACCOUNTANTS Menu RO",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

@@ -1,0 +1,1 @@
+import{r as e}from"./useRouter-CnG7R4es.js";import{t}from"./legal-view-BsP6Bg5z.js";var n=e(),r=()=>(0,n.jsx)(t,{path:`/privacy-policy`});export{r as component};

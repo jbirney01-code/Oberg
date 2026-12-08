@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("file:///workspace/.grok/fonts/CormorantGaramond-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("file:///workspace/.grok/fonts/CormorantGaramond-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("file:///workspace/.grok/fonts/CormorantGaramond-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  width: 1200px;
+  height: 630px;
+  overflow: hidden;
+  background: #F5F0E6;
+}
+.card {
+  width: 1200px;
+  height: 630px;
+  background: #F5F0E6;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.frame {
+  position: absolute;
+  inset: 26px;
+  border: 1px solid #C9A227;
+}
+.frame-inner {
+  position: absolute;
+  inset: 32px;
+  border: 1px solid rgba(10, 37, 64, 0.28);
+}
+.lockup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translateY(-4px);
+}
+.mark {
+  width: 292px;
+  height: 283px;
+  object-fit: contain;
+  display: block;
+}
+.name {
+  margin-top: 6px;
+  font-family: "Cormorant Garamond", "Liberation Serif", serif;
+  font-weight: 500;
+  font-size: 76px;
+  line-height: 0.85;
+  color: #0A2540;
+  letter-spacing: 0.005em;
+}
+.rule {
+  width: 132px;
+  height: 1px;
+  background: #C9A227;
+  margin: 18px 0 16px;
+}
+.cred {
+  font-family: "Cormorant Garamond", "Liberation Serif", serif;
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 1;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: #2C2C2C;
+  padding-left: 0.34em;
+}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="frame"></div>
+    <div class="frame-inner"></div>
+    <div class="lockup">
+      <img class="mark" src="file:///workspace/public/images/mark.png" alt="">
+      <div class="name">Oberg & Co.</div>
+      <div class="rule"></div>
+      <div class="cred">Certified Public Accountants</div>
+    </div>
+  </div>
+</body>
+</html>
